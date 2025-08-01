@@ -1,0 +1,33 @@
+.different-invoice{
+    font-size: 14px;
+}
+.textView{
+    display: inline;
+    position:absolute;
+    left: 15px;
+}
+.information-show{
+    position:absolute;
+    height: auto;
+    width: 48%;
+    right: 5px;
+    border: 1px solid black;
+    border-radius: 10px;
+}
+.fetchDataShow{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.card-margin{
+    height: auto;
+    margin-left: -55px;
+    right: 5px;
+    border: 1px solid black;
+    border-radius: 10px;
+}
+.card-margin-notes{
+    height: auto;
+    margin-left: -30px;
+    right: 5px;
+    border: 1px solid black;
+    border-radius: 10px;
+}

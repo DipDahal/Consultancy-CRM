@@ -1,0 +1,6 @@
+image/jpeg
+application/vnd.ms-excel
+application/msword
+image/png
+application/pdf
+text/plain

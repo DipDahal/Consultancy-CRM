@@ -1,0 +1,23 @@
+.myIdentity{
+    position: absolute;
+    top: 30px;
+    right: 10px;
+}
+.modalstructure{
+   width: 500px;
+}
+.imagecenter{
+    position: absolute;
+    left: 200px;
+}
+.myIdentityLeft{
+    position: absolute;
+    top: 30px;
+    left: 10px;
+}
+.bottomMargin{
+    margin-bottom: 20px;
+}
+.phoneLegthControl{
+    width: 370px;
+}
